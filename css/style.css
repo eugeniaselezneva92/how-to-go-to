@@ -109,7 +109,7 @@ body {
 .hero-bg {
   position: absolute;
   inset: 0;
-  background: url('../images/fuji.jpg') center/cover no-repeat;
+  background: linear-gradient(135deg, #1a1a1a, #c8102e);
   filter: brightness(0.55);
   z-index: -1;
 }
@@ -316,7 +316,7 @@ h2 {
 }
 
 /* Responsive */
-@media (max-width: 768px) {
+@media (max-width: 1100px) {
   .nav-links {
     display: none;
     position: absolute;

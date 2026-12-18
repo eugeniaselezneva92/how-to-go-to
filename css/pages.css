@@ -48,3 +48,7 @@
   color: var(--color-primary);
   font-weight: 600;
 }
+
+.content h2[id] {
+  scroll-margin-top: 90px;
+}
